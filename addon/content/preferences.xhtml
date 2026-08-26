@@ -1,0 +1,113 @@
+<linkset>
+  <html:link rel="localization" href="__addonRef__-preferences.ftl" />
+</linkset>
+<vbox onload="Zotero.__addonInstance__.hooks.onPrefsEvent('load', { window })">
+  <groupbox>
+    <label><html:h2 data-l10n-id="pref-ai-title"></html:h2></label>
+    <html:div class="__addonRef__-grid">
+      <html:label
+        for="zotero-prefpane-__addonRef__-provider"
+        data-l10n-id="pref-provider"
+      ></html:label>
+      <menulist id="zotero-prefpane-__addonRef__-provider" native="true">
+        <menupopup></menupopup>
+      </menulist>
+
+      <html:label
+        for="zotero-prefpane-__addonRef__-baseUrl"
+        data-l10n-id="pref-base-url"
+      ></html:label>
+      <html:input
+        type="text"
+        id="zotero-prefpane-__addonRef__-baseUrl"
+        preference="baseUrl"
+      />
+
+      <html:label
+        for="zotero-prefpane-__addonRef__-apiKey"
+        data-l10n-id="pref-api-key"
+      ></html:label>
+      <html:input
+        type="password"
+        id="zotero-prefpane-__addonRef__-apiKey"
+        preference="apiKey"
+      />
+
+      <html:label
+        for="zotero-prefpane-__addonRef__-model"
+        data-l10n-id="pref-model"
+      ></html:label>
+      <html:input
+        type="text"
+        id="zotero-prefpane-__addonRef__-model"
+        preference="model"
+      />
+
+      <html:label
+        for="zotero-prefpane-__addonRef__-language"
+        data-l10n-id="pref-language"
+      ></html:label>
+      <menulist
+        id="zotero-prefpane-__addonRef__-language"
+        preference="language"
+        native="true"
+      >
+        <menupopup>
+          <menuitem label="简体中文" value="zh-CN" />
+          <menuitem label="繁體中文" value="zh-TW" />
+          <menuitem label="English" value="en" />
+          <menuitem label="日本語" value="ja" />
+          <menuitem label="한국어" value="ko" />
+          <menuitem label="Deutsch" value="de" />
+          <menuitem label="Français" value="fr" />
+          <menuitem label="Español" value="es" />
+          <menuitem label="Português" value="pt" />
+          <menuitem label="Русский" value="ru" />
+        </menupopup>
+      </menulist>
+
+      <html:label
+        for="zotero-prefpane-__addonRef__-prompt"
+        data-l10n-id="pref-prompt"
+      ></html:label>
+      <html:textarea
+        id="zotero-prefpane-__addonRef__-prompt"
+        preference="prompt"
+        rows="3"
+        data-l10n-id="pref-prompt-placeholder"
+      ></html:textarea>
+    </html:div>
+    <checkbox
+      id="zotero-prefpane-__addonRef__-readPdf"
+      preference="readPdf"
+      data-l10n-id="pref-read-pdf"
+      native="true"
+      style="margin-top: 10px"
+    />
+    <hbox align="center" style="margin-top: 8px; gap: 8px">
+      <button id="zotero-prefpane-__addonRef__-test" data-l10n-id="pref-test" />
+      <html:span
+        id="zotero-prefpane-__addonRef__-status"
+        style="opacity: 0.8"
+      ></html:span>
+    </hbox>
+    <html:p
+      data-l10n-id="pref-ai-hint"
+      style="opacity: 0.7; margin-top: 8px"
+    ></html:p>
+  </groupbox>
+  <vbox>
+    <html:label
+      data-l10n-id="pref-help"
+      data-l10n-args='{"time": "__buildTime__","name": "__addonName__","version":"__buildVersion__"}'
+      style="opacity: 0.6"
+    ></html:label>
+  </vbox>
+  <html:style>
+    .__addonRef__-grid { display: grid; grid-template-columns: max-content 1fr;
+    gap: 8px 12px; align-items: center; max-width: 640px; } .__addonRef__-grid
+    input, .__addonRef__-grid textarea, .__addonRef__-grid menulist { width:
+    100%; box-sizing: border-box; } .__addonRef__-grid textarea { resize:
+    vertical; font: inherit; }
+  </html:style>
+</vbox>

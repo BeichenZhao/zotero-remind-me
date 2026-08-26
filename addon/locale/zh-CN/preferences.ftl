@@ -1,0 +1,15 @@
+pref-ai-title = AI 生成设置
+pref-provider = 服务商
+pref-base-url = API 地址
+pref-api-key = API Key
+pref-model = 模型
+pref-language = 生成语言
+pref-prompt = 附加要求
+pref-prompt-placeholder =
+    .placeholder = 可选。例如："侧重方法而非结论"、"不超过 40 字"
+pref-test =
+    .label = 测试连接
+pref-ai-hint = 选择服务商会自动填入默认地址和模型，可手动修改（模型名以各家最新文档为准）。Claude 使用 Anthropic 原生接口，其余均为 OpenAI 兼容接口（地址需包含 /v1）。Qwen 需把地址中的 {WorkspaceId} 换成你的阿里云百炼工作空间 ID。
+pref-help = { $name } Build { $version } { $time }
+pref-read-pdf =
+    .label = 生成时读取 PDF 全文（不截断，全部发送；更准但更慢、更费 token）

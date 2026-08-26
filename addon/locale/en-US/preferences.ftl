@@ -1,0 +1,15 @@
+pref-ai-title = AI Generation
+pref-provider = Provider
+pref-base-url = API Base URL
+pref-api-key = API Key
+pref-model = Model
+pref-language = Output language
+pref-prompt = Extra instructions
+pref-prompt-placeholder =
+    .placeholder = Optional, e.g. "focus on the method", "under 30 words"
+pref-test =
+    .label = Test connection
+pref-ai-hint = Picking a provider fills in its default URL and model; edit freely (check each vendor's docs for current model names). Claude uses the native Anthropic API; all others use the OpenAI-compatible format (URL must include /v1). For Qwen, replace {WorkspaceId} in the URL with your Model Studio workspace ID.
+pref-help = { $name } Build { $version } { $time }
+pref-read-pdf =
+    .label = Read the full PDF text when generating (sent untruncated; more accurate but slower and costs more tokens)
