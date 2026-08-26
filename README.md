@@ -6,6 +6,8 @@ Remember what every paper in your Zotero library is about — without opening it
 Hover over an item and a small card shows your notes on that paper in three tabs: **Brief**, **Novelty** and **Limitation**. Write them yourself, or let AI draft them from the abstract and the PDF.  
 鼠标悬停在文献上，弹出一张小卡片，分三个标签页显示你对这篇论文的笔记：**简述**、**创新点**、**局限性**。可以自己写，也可以让 AI 根据摘要和 PDF 起草。
 
+![Hover card showing the Brief tab for "Attention is All you Need"](docs/hover-card.png)
+
 Requires Zotero 7 or later.  
 需要 Zotero 7 及以上版本。
 
