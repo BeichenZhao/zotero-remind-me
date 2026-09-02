@@ -41,8 +41,8 @@ The Brief also shows up as a "RemindMe" row in the item pane on the right, where
 
 ## Setup / 设置
 
-1. Download `remind-me.xpi` from [Releases](../../releases).  
-   从 [Releases](../../releases) 下载 `remind-me.xpi`。
+1. Download `remind-me.xpi` from the [latest release](https://github.com/BeichenZhao/zotero-remind-me/releases/latest).  
+   从[最新 Release](https://github.com/BeichenZhao/zotero-remind-me/releases/latest) 下载 `remind-me.xpi`。
 2. In Zotero: Tools → Plugins → gear icon → Install Plugin From File.  
    在 Zotero 中：工具 → 插件 → 齿轮 → Install Plugin From File。
 3. Settings → RemindMe: pick a provider, paste your API key, click "Test connection".  
